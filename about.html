@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Travel Explorer – Tietoa</title>
+  <link rel="stylesheet" href="assets/styles.css">
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container" aria-label="Päänavigaatio">
+      <a class="brand" href="index.html">🌍 Travel Explorer</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">Valikko</button>
+      <ul id="primary-nav" class="nav">
+        <li><a href="index.html">Etusivu</a></li>
+        <li><a href="countries.html">Maat</a></li>
+        <li><a href="about.html" aria-current="page">Tietoa</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container flow">
+    <h1>Tietoa projektista</h1>
+    <p>Tämä harjoitustyö on toteutettu Front End -kurssille. Sivusto sisältää vähintään kolme HTML-sivua, yhteisen CSS:n ja JavaScriptin, sekä käyttää julkista rajapintaa ilman API-avainta: <code>https://restcountries.com</code>.</p>
+    <h2>Tekninen toteutus</h2>
+    <ul>
+      <li>Responsiivinen asettelu ja CSS Grid/Flexbox.</li>
+      <li>Saavutettavuus: aria-atribuutit, kontrasti, näppäimistötuki.</li>
+      <li>JavaScript: asynkroninen <code>fetch</code>, virheenkäsittely, suodatus ja haku.</li>
+      <li>Modulaarinen koodi: <code>api.js</code> (rajapinta), <code>app.js</code> (UI-käytös).</li>
+    </ul>
+    <h2>Lähteet ja lisenssit</h2>
+    <ul>
+      <li>REST Countries data: CC BY 4.0 (katso palvelun sivu).</li>
+      <li>Emoji-logo © Unicode.</li>
+    </ul>
+    <h2>Tekijyys</h2>
+    <p>Koodi ja ulkoasu on tehty tätä tehtävää varten. Voit muokata tekijätietoja ennen palautusta.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 Travel Explorer • <a href="about.html">Tietoa</a></p>
+    </div>
+  </footer>
+</body>
+</html>

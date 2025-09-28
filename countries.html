@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Travel Explorer – Maat</title>
+  <link rel="stylesheet" href="assets/styles.css">
+  <script defer src="js/api.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container" aria-label="Päänavigaatio">
+      <a class="brand" href="index.html">🌍 Travel Explorer</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">Valikko</button>
+      <ul id="primary-nav" class="nav">
+        <li><a href="index.html">Etusivu</a></li>
+        <li><a href="countries.html" aria-current="page">Maat</a></li>
+        <li><a href="about.html">Tietoa</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container flow">
+    <h1>Maat</h1>
+
+    <form class="toolbar" id="filters" role="search">
+      <label>
+        Hae:
+        <input type="search" id="q" name="q" placeholder="esim. Finland" aria-label="Haku">
+      </label>
+      <label>
+        Manner:
+        <select id="region" name="region" aria-label="Manner">
+          <option value="">Kaikki</option>
+          <option>Africa</option>
+          <option>Americas</option>
+          <option>Asia</option>
+          <option>Europe</option>
+          <option>Oceania</option>
+        </select>
+      </label>
+      <button class="button" type="submit">Suodata</button>
+      <button class="button ghost" type="reset">Tyhjennä</button>
+    </form>
+
+    <div id="status" role="status" aria-live="polite"></div>
+    <section id="countries" class="grid" aria-label="Maat"></section>
+  </main>
+
+  <template id="country-card">
+    <article class="card">
+      <img class="flag" alt="">
+      <h3 class="name"></h3>
+      <p class="meta"></p>
+      <button class="button small details-btn" type="button">Lisätiedot</button>
+      <div class="details hidden"></div>
+    </article>
+  </template>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 Travel Explorer • <a href="about.html">Tietoa</a></p>
+    </div>
+  </footer>
+</body>
+</html>

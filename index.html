@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Travel Explorer – Etusivu</title>
+  <link rel="stylesheet" href="assets/styles.css">
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container" aria-label="Päänavigaatio">
+      <a class="brand" href="index.html">🌍 Travel Explorer</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">Valikko</button>
+      <ul id="primary-nav" class="nav">
+        <li><a href="index.html" aria-current="page">Etusivu</a></li>
+        <li><a href="countries.html">Maat</a></li>
+        <li><a href="about.html">Tietoa</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container flow">
+    <h1>Hei! 👋</h1>
+    <p>Tämä on kurssin harjoitustyö: vähintään kolme HTML-sivua, yhteinen CSS ja tarvittavat JavaScript-tiedostot sekä julkinen API.</p>
+    <section class="card">
+      <h2>Mitä sivusto tekee?</h2>
+      <p>Sivusto hyödyntää <strong>REST Countries</strong> -avointa rajapintaa ja näyttää maiden perustiedot. Voit selata,
+         hakea ja suodattaa maita ja tarkastella yksityiskohtia.</p>
+      <p><a class="button" href="countries.html">Aloita selaaminen</a></p>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h3>HTML</h3>
+        <p>Semanttinen rakenne (header, nav, main, section, article, footer), saavutettavuus, responsiivisuus.</p>
+      </article>
+      <article class="card">
+        <h3>CSS</h3>
+        <p>Yhteinen tyylitiedosto, moderni typografia ja värit, tumman tilan tuki (prefers-color-scheme).</p>
+      </article>
+      <article class="card">
+        <h3>JavaScript</h3>
+        <p>Haku, suodatus ja dynaaminen lataus REST Countries -APIsta (<code>fetch</code>, virheenkäsittely).</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 Travel Explorer • <a href="about.html">Tietoa</a></p>
+    </div>
+  </footer>
+</body>
+</html>
